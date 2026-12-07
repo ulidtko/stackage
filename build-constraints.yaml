@@ -2470,6 +2470,9 @@ packages:
         - system-argv0
         - markdown-unlit
 
+    "Brian McKenna <brian@brianmckenna.org> @puffnfresh":
+        - jwt
+
     "Sven Bartscher sven.bartscher@weltraumschlangen.de @kritzefitz":
         - setlocale
 
